@@ -8,7 +8,7 @@
 > - Dart
 - Interpreted (scripting) languages
 > - Lua
-> - Python
+> - [Python](programmingLanguages/python)
 > - bash
 > - zsh
 > - R
